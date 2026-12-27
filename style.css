@@ -1,0 +1,288 @@
+body{
+    background-color: rgba(255, 255, 255); 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.explore-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.explore-arrow {
+    flex: 0 0 auto;
+    margin-left: 10px;
+}
+.click {
+    display: inline-flex;
+    width: 0.52em;
+    height: 0.62em;
+    vertical-align: 0.02em;
+    margin: 0 0.06em;
+}
+
+.click svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.click-cursor {
+    fill: #111;
+    stroke: #fff;
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+}
+
+.click-rays {
+    fill: none;
+    stroke: #174bff;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+
+.moon-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.explore-arrow {
+    width: 14px;
+    height: 14px;
+}
+
+.explore-arrow-path {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.menubar ul{
+    display: flex;
+    font-weight: 500;
+}
+.menubar ul li:nth-child(n + 2):nth-child(-n + 6) , .menubar ul li:nth-child(8){
+    list-style: none;
+    margin-right: 50px;
+    margin-top: 10px;
+}
+.menubar ul li button{
+    text-align: center;
+}
+.menubar ul li:nth-child(n+3):nth-child(-n+6) button{
+    font-weight: 600;
+    font-size: 12pt;
+    width: 70px;
+    padding: 5px;
+    background-color: rgba(255, 255, 255, 0);
+    border: 0;
+    transition: 180ms ease;
+}
+.menubar ul li:nth-child(n+2):nth-child(-n+6) button:hover{
+    border-left: 3px solid blue;
+    border-right: 3px solid blue;
+    border-bottom: 3px solid blue;
+    border-left: 0;
+    border-right: 0;
+}
+.menubar ul li:nth-child(1){
+    margin-right: 300px;
+    font-weight: 750;
+    font-size: 17pt;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.brand-logo {
+    display: block;
+    width: 64px;
+    height: auto;
+    flex: 0 0 auto;
+}
+.menubar ul li:nth-child(2) button{
+    font-weight: 600;
+    font-size: 12pt;
+    width: 70px;
+    padding: 5px;
+    border: 0;
+    border-bottom: 3px solid blue;
+    background-color: rgba(255, 255, 255, 0);
+}
+.menubar ul li:nth-child(7){
+    list-style: none;
+    margin-right: 30px;
+}
+.menubar ul li:nth-child(7) button {
+    margin-top: 5px;
+    margin-left: 120px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 35px;
+    margin-right: 2px;
+    padding: 0 14px;
+    white-space: nowrap;
+    border-radius: 40px;
+    background-color: rgba(245, 255, 185, 0.222);
+    border: 2px solid rgb(231, 231, 231);
+    font-weight: 700;
+}
+.menubar ul li:nth-child(n + 2):nth-child(-n + 6) > button {
+    transform: translateX(var(--pull, 0px));
+    transition: transform 180ms ease;
+}
+.circle {
+    flex: 0 0 10px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(2, 210, 2);
+}
+.menubar ul li:nth-child(8) button{
+    background: #111;
+    color: #fff;
+    border: 1px solid #111;
+    border-radius: 999px;
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    margin-top: -7px;
+}
+
+.moon-button svg {
+    display: block;
+    flex: 0 0 24px;
+    transform: translateX(-1px);
+}
+
+.moon-button path {
+    fill: white;
+}
+.menubar ul li:nth-child(1) button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    background-color: rgba(255, 255, 255, 0);
+    border: 0;
+    margin-top: -10px;
+    font-size: 17.5pt;
+    font-weight: 795;
+}
+.hero .top-widgets button{
+    margin-top: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 35px;
+    padding: 0 14px;
+    white-space: nowrap;
+    border-radius: 40px;
+    background-color: rgba(255, 255, 255);
+    border: 2px solid rgb(231, 231, 231);
+    font-weight: 750;
+    font-size: 13pt;
+}
+.hero .top-widgets button div {
+    flex: 0 0 10px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(2, 2, 210);
+}
+.top-widgets{
+    display: inline-flex;
+    margin-top: 40px;
+    margin-left: 60px;
+}
+.line{
+    margin-top: 32px;
+    margin-left: 10px;
+    width: 50px;
+    background-color: black;
+    height: 1px;
+}
+.head-text{
+    margin-top: 0;
+    margin-bottom: 20px;
+    margin-left: 60px;
+    font-size: 83pt;
+    font-weight: 900;
+    word-spacing: -0.1em;
+    letter-spacing: -0.03em;    
+    line-height: 0.9;
+}
+.move{
+    color: blue;
+}
+.body-text{
+    font-size: 15pt;
+    margin: 0;
+    font-weight: 470;
+    margin-left: 60px;
+}
+.orb{
+    height: 80vh;
+    width: 60%;
+    float: top;
+    float: right;
+    margin-top: -500px;
+}
+.explore-button{
+    margin-left: 60px;
+    margin-top: 30px;
+    height: 60px;
+    color: white;
+    border: 0;
+    font-size: 15pt;
+    font-weight: 550;
+    justify-content: center;
+    background-color: blue;
+    border-radius: 50px;
+    width: 250px;
+    box-shadow: 0 0 25px rgb(29, 29, 188);
+}
+.footer{
+    margin-top: 35px;
+    margin-left: 60px;
+    font-size: 13pt;
+    font-weight: 600;
+}
+.scroll{
+    margin-left: 950px;
+}
+.scroll-arrow{
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    border: 2px solid black;
+    font-size: 21pt;
+    text-align: center;
+    background-color: #ffffff00;
+    margin-left: 5px;
+}
+.trusted-logos {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.trusted-logo {
+    display: block;
+    width: 40px;
+    height: 40px;
+}
+
+.github-logo,
+.globe-logo {
+    color: #222;
+}
