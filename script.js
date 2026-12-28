@@ -57,3 +57,6 @@ function lightmode() {
     button.querySelector("svg").innerHTML = '<path d="M20.35 15.65A9 9 0 0 1 8.35 3.65 9.75 9.75 0 1 0 20.35 15.65Z"/>';
     button.onclick = darkmode;
 }
+function animove(){
+    document.getElementById("move").innerText = "MOVE."
+}

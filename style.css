@@ -222,6 +222,7 @@ body{
 }
 .move{
     color: blue;
+    transition: 1s;
 }
 .body-text{
     font-size: 15pt;
@@ -235,6 +236,7 @@ body{
     float: top;
     float: right;
     margin-top: -500px;
+    animation: orb-float 3s ease-in-out infinite;
 }
 .explore-button{
     margin-left: 60px;
@@ -249,6 +251,10 @@ body{
     border-radius: 50px;
     width: 250px;
     box-shadow: 0 0 25px rgb(29, 29, 188);
+    transition: 500ms ease-in;
+}
+.explore-button:hover{
+    width: 350px;
 }
 .footer{
     margin-top: 35px;
@@ -290,4 +296,18 @@ body{
 .menubar.white-text,
 .menubar.white-text button {
     color: white;
+}
+
+@keyframes orb-float {
+    0%{
+        transform: translateY(0),;
+    }
+    50% {
+        transform: translateY(-18px);
+        width: 55%;
+        height: 75vh;
+    }
+    100% {
+        transform: translateY(0),;
+    }
 }
