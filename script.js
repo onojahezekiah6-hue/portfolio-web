@@ -27,6 +27,7 @@ function darkmode() {
     document.querySelector(".github-logo").style.color = "white";
     document.querySelector(".globe-logo").style.color = "white";
     document.querySelector(".menubar").classList.add("white-text");
+    document.querySelector(".body-text").style.color = "White"
 
     const about = document.querySelector(".about");
     about.style.backgroundImage = "url(pictures/darkabout.png)";
@@ -67,6 +68,7 @@ function lightmode() {
     document.querySelector(".github-logo").style.color = "";
     document.querySelector(".globe-logo").style.color = "";
     document.querySelector(".menubar").classList.remove("white-text");
+    document.querySelector(".body-text").style.color = "black"
 
     const about = document.querySelector(".about");
     about.style.backgroundImage = "url(pictures/lightabout.png)";
